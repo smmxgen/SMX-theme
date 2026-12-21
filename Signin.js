@@ -1,5 +1,4 @@
 
-<script>
 /* SMMXGEN NOVA — Dark-first premium homepage + Light/Dark switch
    Perfect Panel-safe enhancement. Native login form is preserved.
 */
@@ -240,4 +239,3 @@
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
-</script>
